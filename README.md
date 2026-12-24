@@ -85,7 +85,8 @@ Buka **Swagger UI** di `http://127.0.0.1:8000/docs` dan **Locust Web UI** di `ht
 
 ---
 
-## Tautan Video & Laporan
+## Tautan Video, Rilis APK & Laporan
 
+- **Rilis APK (GitHub Releases):** [https://github.com/arryakk/nexapos/releases/tag/v2.0.0](https://github.com/arryakk/nexapos/releases/tag/v2.0.0)
 - **Video Demo & Presentasi (YouTube):** [https://youtu.be/VS5tXa9Bb5w?is=mF6BncBoOfMqqaL_](https://youtu.be/VS5tXa9Bb5w?is=mF6BncBoOfMqqaL_)
 - **Laporan Resmi UAS (PDF):** [kasir_pintar/docs/Laporan_UAS_SOA_NexaPos.pdf](kasir_pintar/docs/Laporan_UAS_SOA_NexaPos.pdf)
