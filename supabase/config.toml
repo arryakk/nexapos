@@ -1,0 +1,13 @@
+project_id = "kasir-pintar"
+
+[functions.create-staff-account]
+verify_jwt = false
+
+[functions.update-user-role]
+verify_jwt = false
+
+[functions.deactivate-user]
+verify_jwt = false
+
+[functions.assign-cashier]
+verify_jwt = false
